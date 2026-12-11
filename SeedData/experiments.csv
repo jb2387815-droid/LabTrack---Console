@@ -1,0 +1,13 @@
+﻿Id,Name,Finished,Teacher,Section,Schedule,Released
+1,Ohm's Law and Resistor Networks,true,t.villanueva,EELAB-1A,2026-11-04 08:00,true
+2,Kirchhoff's Voltage and Current Laws,true,t.villanueva,EELAB-1B,2026-11-11 08:00,true
+3,AC Power Measurement with Wattmeter,false,t.ramos,EELAB-2A,2026-11-18 13:00,true
+4,Single-Phase Transformer Test,false,t.villanueva,EELAB-1A,2026-11-24 08:00,false
+5,Diode Characteristics,true,t.manalo,ECELAB-1A,2026-11-05 10:00,true
+6,RC Filters and Frequency Response,true,t.manalo,ECELAB-1B,2026-11-12 10:00,true
+7,Op-Amp Inverting and Non-Inverting Amplifier,false,t.garcia,ECELAB-2A,2026-11-18 15:00,true
+8,BJT Biasing and Amplifier,false,t.manalo,ECELAB-1A,2026-11-26 10:00,false
+9,Water Hardness by EDTA Titration,true,t.delrosario,CHELAB-1A,2026-11-06 13:00,true
+10,pH and Buffer Solutions,true,t.delrosario,CHELAB-1B,2026-11-13 13:00,true
+11,Conductivity of Electrolyte Solutions,false,t.santos,CHELAB-2A,2026-11-19 09:00,true
+12,Viscosity of Liquids (Ostwald Viscometer),false,t.delrosario,CHELAB-1A,2026-11-27 13:00,false

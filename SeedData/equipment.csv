@@ -1,0 +1,45 @@
+﻿Id,Name,Total,Borrowed,NeedsReplacement,Lab
+1,Digital Multimeter,16,0,1,Electrical Lab
+2,DC Power Supply,12,0,1,Electrical Lab
+3,Analog Ammeter,18,0,1,Electrical Lab
+4,Analog Voltmeter,18,0,0,Electrical Lab
+5,Wattmeter,10,3,1,Electrical Lab
+6,Rheostat,16,3,2,Electrical Lab
+7,Variable Autotransformer (Variac),8,3,0,Electrical Lab
+8,Single-Phase Transformer Trainer,8,0,0,Electrical Lab
+9,DC Motor Trainer Set,6,0,1,Electrical Lab
+10,Clamp Meter,8,3,0,Electrical Lab
+11,Connecting Wire Set,40,3,3,Electrical Lab
+12,Stopwatch,12,0,1,Electrical Lab
+13,Safety Goggles,40,6,2,Electrical Lab
+14,Insulated Gloves,20,3,1,Electrical Lab
+15,Digital Multimeter,20,0,2,Electronics Lab
+16,DC Power Supply,14,3,1,Electronics Lab
+17,Breadboard,24,3,0,Electronics Lab
+18,Digital Oscilloscope,12,3,1,Electronics Lab
+19,Function Generator,10,3,0,Electronics Lab
+20,Soldering Station,14,0,2,Electronics Lab
+21,Resistor Kit,30,3,0,Electronics Lab
+22,Capacitor Kit,30,0,2,Electronics Lab
+23,Diode and Transistor Kit,25,0,1,Electronics Lab
+24,Op-Amp IC Kit,20,3,0,Electronics Lab
+25,Logic Trainer Board,12,0,1,Electronics Lab
+26,Jumper Wire Set,40,3,2,Electronics Lab
+27,Safety Goggles,30,0,1,Electronics Lab
+28,Anti-Static Wrist Strap,30,0,3,Electronics Lab
+29,Beaker 250 mL,60,6,3,Chemistry Lab
+30,Erlenmeyer Flask 250 mL,40,0,0,Chemistry Lab
+31,Graduated Cylinder 100 mL,30,2,1,Chemistry Lab
+32,Burette 50 mL,24,0,2,Chemistry Lab
+33,Burette Stand with Clamp,24,0,0,Chemistry Lab
+34,Volumetric Pipette 25 mL,30,0,3,Chemistry Lab
+35,pH Meter,10,0,1,Chemistry Lab
+36,Magnetic Stirrer,10,0,0,Chemistry Lab
+37,Conductivity Meter,6,2,0,Chemistry Lab
+38,Ostwald Viscometer,12,0,1,Chemistry Lab
+39,Analytical Balance,8,0,1,Chemistry Lab
+40,Hot Plate,12,0,1,Chemistry Lab
+41,Digital Thermometer,20,2,1,Chemistry Lab
+42,Stopwatch,12,0,1,Chemistry Lab
+43,Safety Goggles,80,4,4,Chemistry Lab
+44,Lab Apron,60,0,4,Chemistry Lab

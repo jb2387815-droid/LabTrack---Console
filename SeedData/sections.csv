@@ -1,0 +1,10 @@
+﻿Section,Teacher,Lab,Password,Members,GroupSize
+EELAB-1A,t.villanueva,Electrical Lab,labtrack123,"Dela Cruz, Juan;Reyes, Maria Clara",0
+EELAB-1B,t.villanueva,Electrical Lab,labtrack123,"Bautista, Carlo",0
+EELAB-2A,t.ramos,Electrical Lab,labtrack123,"Salazar, Andrea",0
+ECELAB-1A,t.manalo,Electronics Lab,labtrack123,"Flores, Angelica;Torres, Mark Anthony",0
+ECELAB-1B,t.manalo,Electronics Lab,labtrack123,"Navarro, Kristine Joy",0
+ECELAB-2A,t.garcia,Electronics Lab,labtrack123,"Gutierrez, Luis",0
+CHELAB-1A,t.delrosario,Chemistry Lab,labtrack123,"Aquino, Bianca;Castillo, Jerome",0
+CHELAB-1B,t.delrosario,Chemistry Lab,labtrack123,"Mercado, Rafael",0
+CHELAB-2A,t.santos,Chemistry Lab,labtrack123,"Villaruz, Sofia",0

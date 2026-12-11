@@ -1,0 +1,20 @@
+﻿Id,Username,FullName,Role,Password,Section,Lab
+1,labop.dizon,Ramon Dizon,Admin,labtrack123,,Electrical Lab
+2,labop.santiago,Elena Santiago,Admin,labtrack123,,Electrical Lab
+3,nas.mendoza,Joel Mendoza,Staff,labtrack123,,Electrical Lab
+4,nas.tan,Grace Tan,Staff,labtrack123,,Electrical Lab
+5,t.villanueva,Ricardo Villanueva,Teacher,labtrack123,,Electrical Lab
+6,t.ramos,Ernesto Ramos,Teacher,labtrack123,,Electrical Lab
+7,labop.cabrera,Liza Cabrera,Admin,labtrack123,,Electronics Lab
+8,labop.navarro,Victor Navarro,Admin,labtrack123,,Electronics Lab
+9,nas.lopez,Dennis Lopez,Staff,labtrack123,,Electronics Lab
+10,nas.uy,Cynthia Uy,Staff,labtrack123,,Electronics Lab
+11,t.manalo,Teresita Manalo,Teacher,labtrack123,,Electronics Lab
+12,t.garcia,Paolo Garcia,Teacher,labtrack123,,Electronics Lab
+13,labop.bautista,Hector Bautista,Admin,labtrack123,,Chemistry Lab
+14,labop.flores,Marites Flores,Admin,labtrack123,,Chemistry Lab
+15,nas.aguilar,Rowena Aguilar,Staff,labtrack123,,Chemistry Lab
+16,nas.pineda,Jun Pineda,Staff,labtrack123,,Chemistry Lab
+17,t.delrosario,Benjamin Del Rosario,Teacher,labtrack123,,Chemistry Lab
+18,t.santos,Maria Santos,Teacher,labtrack123,,Chemistry Lab
+19,admin,John Henry C. Beltran,Admin,123456,,
